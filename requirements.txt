@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+streamlit
+jupyter
+wordcloud
+kaggle
+
