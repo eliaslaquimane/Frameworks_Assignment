@@ -41,9 +41,16 @@ jupyter notebook notebooks/analysis.ipynb
 ## Data
 - Place your data files in the `data/` directory. The `data/` folder is gitignored by default to avoid committing large or sensitive datasets.
 
+### Download the Dataset
+You can download the CORD-19 dataset from Kaggle:
+[CORD-19 Research Challenge on Kaggle](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
+
 ## Requirements
 - Python 3.7+
 - See `requirements.txt` for all dependencies.
 
 ## License
 This project is for educational purposes.
+
+## Author
+Elias Alberto Laquimane
